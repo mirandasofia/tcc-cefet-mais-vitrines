@@ -1,0 +1,183 @@
+
+      body{font-family: 'Quicksand', sans-serif}
+
+      
+      /*nav div:hover{ background: #f5f5f5 }*/
+
+
+      nav{width: 100vw;}
+      nav ul li a{color: #212121}
+
+      .espaço-carousel{position: relative;
+        margin-top: 5vh}
+      
+      .titulo{background: #212121; color: #fafafa; border: double; text-align: center;}
+      .titulo1{background: #212121; color: #fafafa; border: double; text-align: center;}
+      p{color: #212121}
+      h6{color: #212121}
+      .cor{color: #212121}
+
+      .display{display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;}
+
+      .follow-us{margin-top: 5vh; margin-bottom: 5vh}
+
+      footer {background: #e1e1e1}
+      footer i {font-size: .5em;}
+
+      footer h6:nth-child(1) {font-size: 1.2em}
+
+      .redes-sociais{padding-top: 1.5vh}
+      button{background: #f4511e}
+
+      strong{font-weight: 700}
+
+      .cadastrar{margin-top: 5vh; text-decoration: underline;}
+      .cadastrar:hover{color: #f4511e}
+
+      .container{width: 80vw}
+
+      #arrow{margin-top: -3.5vh; margin-left: 0.2vw }
+
+      .dropdown-content {margin-top: 5vh}
+      main .row:nth-child(2){height: 80vh}
+      .carousel-destaques{margin-top: -10vh}
+
+      footer a{color: #212121}
+      footer a:hover{color: #f4511e}
+      .carousel-depoimentos{margin-top: -5vh;}
+      
+      .border{border-bottom: double black}
+      
+      img,
+      object,
+      embed,
+      video,
+      iframe,
+      iframe[style]{
+          max-width: 100%;
+          height: auto
+      }
+      
+
+        @media (max-width: 374px)
+        {
+          .fonte{font-size: 0.81em}
+          .container-lojas{width: 80vw; margin-left: -20vw}
+          main h5{font-size: 1.2em}
+          footer h6{font-size: 1em}
+          main .row:nth-child(2){height: 90vh}
+          .tamanho-imagem1{width: 100vw}
+          .destaques-semana{height: 85vh}
+        }
+
+        @media (max-width: 767px)
+        { .linha{width: 100vw} 
+          nav a {font-size: 1.5em}
+          .espaço-carousel{width: 80vw; margin-left: 2vw; height: 35vh}
+          .destaques-lojas{width: 20vw;}
+          .titulo{margin-top: 5vh; margin-bottom: 5vh}
+          .titulo1{margin-top: 5vh; margin-bottom: 5vh}
+          .container-lojas{margin-left: 5vw}
+          main h4{font-size: 1.2em}
+          footer h6{margin-top: 4vh}
+          .icone{width: 7vw}
+          .icons{margin-top: -1.8vh}
+          .depoimentos{width: 20vw}
+          main .row:nth-child(2){height: 80vh}
+          .tamanho-imagem{width: 50vw}
+          .carousel-destaques p {width: 40vw; margin-left: 7vw}
+          .h6-destaques{margin-left: 7vw}
+          .tamanho-imagem1{height: 45.2vh; width: 100vw; margin-left: 0}
+          .depoimentos-carousel{width: 35vw; margin-left: 15vw}
+          .destaques-responsivo{margin-left: 5vw}
+          .collapsible-header{width: 62vw;}
+          .botao-entrar{margin-top: 3vh; margin-bottom: 3vh}
+          .collapsible:hover{background: inherit;}
+          .collapsible{background: #fafafa;}
+
+        }
+
+
+        @media (min-width: 768px) and (max-width: 1023px)
+        { .linha{width: 100vw; margin-left: 0vw} 
+          .espaço-carousel{width: 80vw; margin-left: 6vw; height: 45vh}
+          .titulo{margin-top: 7vh; margin-bottom: 5vh}
+          .titulo1{margin-top: 5vh; margin-bottom: 5vh}
+          header a{font-size: 1.8em}
+          .destaques-lojas{width: 15vw; position: relative}
+          .container-lojas{margin-left: 20vw}
+          .container-lojas p{font-size: 1.1em}
+          .icone{width: 6vw}
+         footer h6{font-size: 2em}
+         .depoimentos{width: 8vw;} 
+         .texto{width: 18vw; height: 30vh; text-align: justify;}
+         .icons{margin-top: -1.9vh}
+         .fonte{font-size: 1.5em}
+         .depoimentos p{text-align: center;}
+         main .row:nth-child(2){height: 85vh}
+         .carousel-destaques p {width: 20vw; margin-left: 2vw}
+         .h6-destaques{margin-left: 2vw}
+         .tamanho-imagem1{height: 52vh; width: 100vw}
+         .carousel-destaques{height: 55vh;}
+         main .row:nth-child(3){height: 80vh}
+         .tamanho-imagem{width: 30vw}
+         .collapsible-header{width: 72vw;}
+          .botao-entrar{margin-top: 3vh; margin-bottom: 3vh}
+          .collapsible:hover{background: inherit;}
+          .collapsible{background: #fafafa;}
+        }
+
+
+        @media (min-width: 1024px)
+        {
+          nav{width: 90vw;
+            margin-left: 4.5vw}
+          .linha{width: 90vw; margin-left: 4.5vw;}
+          .espaço-carousel{margin-left: 7vw; width: 38vw; height: 45vh;}
+          .destaques-lojas{width: 8vw; position: relative}
+          .container-lojas{width: 38vw; height: 32vh; margin-left: 5vw}
+          .titulo{width: 30vw; margin-top: 8vh; margin-bottom: 3vh}
+          .titulo1{width: 30vw; margin-top: 8vh; margin-bottom: 3vh}
+          #alinhamento{margin-left: 2vw}
+          main h4{font-size: 1.6em}
+          
+          .icone{width: 2vw}
+          .modal-content h4 {margin-top: 5vh; margin-bottom: 5vh}
+          .icons{margin-top: -1.9vh}
+          .centralizar{margin-left: 35vw}
+          .carousel-destaques{width: 85vw; margin-left: 7vw; height: 45vh}
+          .depoimentos{width: 8vw}          
+          .texto{width: 18vw; height: 30vh; text-align: justify;}
+          .tamanho-imagem{width: 20vw}
+          main .row:nth-child(2){height: 80vh}
+          .carousel-destaques p {width: 15vw; margin-left: 2vw}
+          .h6-destaques{margin-left: 2vw}
+          footer{height: 55vh}
+          .tamanho-imagem1{height: 49.2vh}
+          .formulario{height: 15vh}
+          .copyright{margin-top: 9vh}
+          .collapsible-header{width: 49vw;}
+          .botao-entrar{margin-top: 3vh; margin-bottom: 3vh}
+          .collapsible:hover{background: inherit;}
+          .collapsible{background: #fafafa;}
+          .style-caroussel{height: 80vh; margin-top: -25vh}
+          
+        }
+
+        @media (min-width: 2559px)
+        {
+          header h1{font-size: 6.5em}
+          .fonte{font-size: 2em}
+          section:nth-child(1) h5:nth-child(1){font-size: 3em}
+          section:nth-child(2) h5:nth-child(1){font-size: 3em}
+          section:nth-child(3) h5:nth-child(1){font-size: 3em}
+          main h5{font-size: 2.5em}
+          .depoimentos{width: 10vw} 
+          .texto{font-size: 2em; width: 13vw;}
+          main .row:nth-child(2){height: 80vh}
+
+        }
+        
+        a{color: inherit;}

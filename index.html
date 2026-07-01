@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <!--Import Google Icon Font-->
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+        <!--Import materialize.css-->
+        <link type="text/css" rel="stylesheet" href="css/materialize.min.css"  media="screen,projection"/>
+
+        <!--Let browser know website is optimized for mobile-->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <link href="https://fonts.googleapis.com/css?family=Quicksand" rel="stylesheet">
+        <link rel="stylesheet" type="text/css" href="css/style.css">
+        <meta charset="UTF-8">
+
+        <title>Vitrine Virtual</title>
+        <style>
+            .height{height: 25vh; border: double}
+            .linha{height: 0.5vh; margin-top: 3vh}
+            #borda{width: 98.76vw; border: none; margin-left: -0vw}
+        </style>
+    </head>
+
+    <body>
+        <div class="black height col l12">
+            <header class="col s12 m12 l12">
+                <div class="linha white"></div>
+                <h1 class="center-align white-text">Mais Vitrines</h1>
+
+                <div class="linha white"></div>
+            </header>
+        </div>
+        <!--<header>
+          <div class="linha"></div>
+          <a href="index.html"><h1 class="center-align">Vitrine Virtual</h1></a>
+        </header>-->
+        <!-- Dropdown Structure -->
+        <ul id="dropdown1" class="dropdown-content grey lighten-4">
+            <li class=""><a href="categoria-feminino.php" >Moda Feminina</a></li>
+            <li><a href="categoria-masculino.php">Moda Masculina</a></li>
+            <li><a href="categoria-infantil.php">Moda Infantil</a></li>
+            <li><a href="categoria-infanto-juvenil.php">Moda Infanto Juvenil</a></li>
+        </ul>
+
+        <nav class="grey lighten-4" id="borda">
+            <div class="nav-wrapper grey lighten-4">
+                <ul class="display hide-on-med-and-down">
+                    <li><a class="dropdown-trigger" href="#!" data-target="dropdown1">Categorias<i class="material-icons right">arrow_drop_down</i></a></li>
+                    <li><a href="sass.html">Mais Visitados</a></li>
+                    <li><a href="badges.html">Promoções</a></li>
+                    <li><a href="login.php">Login</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <div class="fixed-action-btn toolbar hide-on-large-only hide-on-med-only">
+            <a class="btn-floating btn-Tiny deep-orange darken-1"><i class="material-icons">arrow_drop_up</i></a>
+            <ul class="show-on-small">
+                <li class="waves-effect waves-light">
+                    <!-- Modal Trigger -->
+                    <a class="waves-effect waves-light btn modal-trigger" href="#modal1"><i class="show-on-large material-icons icons">group_add</i></a>
+
+                    <!-- Modal Structure -->
+                    <div id="modal1" class="modal">
+                        <div class="modal-content">
+                            <h4 class="center-align">Login</h4>
+
+                            <div class="row">
+                                <form class="col s12">
+                                    <div class="row modal-form-row">
+                                        <div class="input-field col s12">
+                                            <input id="email" type="email" class="validate">
+                                            <label for="email">Email</label>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="input-field col s12">
+                                            <input id="password" type="password" class="validate">
+                                            <label for="password">Senha</label>
+                                        </div>
+                                    </div>
+                                    <button class="btn waves-effect waves-light right " type="submit" name="action">Entrar
+                                        <i class="material-icons right icons">send</i>
+                                    </button>
+                                    <a href=""><h6 class="">Cadastrar</h6></a>            
+                                </form>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <a class=" modal-action modal-close waves-effect waves-green btn-flat">Fechar</a>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        <main>
+            <div class="row">
+                <div class="col s12 m12 l12">
+                    <div class="col s12">
+                        <section class="col s12 m12 l6 ">
+                            <div class="espaço-carousel z-depth-2">
+                                <div class="carousel carousel-slider">
+                                    <a class="carousel-item" href="#one!"><img src="images/destaques.gif" class="tamanho-imagem1"></a>
+                                    <a class="carousel-item" href="#two!"><img src="images/destaques2.gif" class="tamanho-imagem1"></a>
+                                    <a class="carousel-item" href="#three!"><img src="images/destaques3.gif" class="tamanho-imagem1"></a>
+                                </div>
+                            </div>
+                        </section>
+                        <div class="col s12 m12 l6">
+                            <div class="col s12 m12 l10 ">
+                                <section class="col s12 m12 l6">
+                                    <div class="titulo1 display" id="alinhamento"><h5>LOJAS EM DESTAQUE</h5></div>
+                                    <div class="container-lojas">
+                                        <a href="" class="waves-effect"><img src="images/lojas.gif" alt="" class="circle responsive-img destaques-lojas"></a>
+                                        <a href="" class="waves-effect"><img src="images/lojas.gif" alt="" class="circle responsive-img destaques-lojas"></a>
+                                        <a href="" class="waves-effect"><img src="images/lojas.gif" alt="" class="circle responsive-img destaques-lojas"></a>
+                                        <br>
+                                        <a href="" class="waves-effect"><img src="images/lojas.gif" alt="" class="circle responsive-img destaques-lojas"></a>
+                                        <a href="" class="waves-effect"><img src="images/lojas.gif" alt="" class="circle responsive-img destaques-lojas"></a>
+                                        <a href="" class="waves-effect"><img src="images/lojas.gif" alt="" class="circle responsive-img destaques-lojas"></a>
+                                    </div>
+                                </section>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="divider"></div>
+                <section class="col s12 m12 l12">
+                    <div class="titulo centralizar"><h5 class="center-align">DESTAQUES DA SEMANA</h5></div>
+                    <h5 class="center-align">Os produtos mais visitados da semana</h5>
+                    <div class="carousel-destaques">   
+                        <div class="carousel" style="height: 80vh; margin-top: -20vh">
+                            <a class="carousel-item" href="#one!">
+                                <div>
+                                    <img src="images/destaques.gif" class="tamanho-imagem destaques-responsivo">
+                                    <h6 class="h6-destaques"><strong>Lorem Ipsum</strong></h6>
+                                    <p>Lorem Ipsum é simplesmente um texto fofo da indústria de impressão e tipografia</p>
+                                </div>
+                            </a>
+                            <a class="carousel-item" href="#two!">
+                                <div>
+                                    <img src="images/destaques2.gif" class="tamanho-imagem destaques-responsivo">
+                                    <h6 class="h6-destaques"><strong>Lorem Ipsum</strong></h6>
+                                    <p>Lorem Ipsum é simplesmente um texto fofo da indústria de impressão e tipografia</p>
+                                </div>
+                            </a>
+                            <a class="carousel-item" href="#three!">
+                                <div>
+                                    <img src="images/destaques3.gif" class="tamanho-imagem destaques-responsivo">
+                                    <h6 class="h6-destaques"><strong>Lorem Ipsum</strong></h6>
+                                    <p class="p-destaques">Lorem Ipsum é simplesmente um texto fofo da indústria de impressão e tipografia</p>
+                                </div>
+                            </a>
+                            <a class="carousel-item" href="#four!">
+                                <div>
+                                    <img src="images/destaques4.gif" class="tamanho-imagem destaques-responsivo">
+                                    <h6 class="h6-destaques"><strong>Lorem Ipsum</strong></h6>
+                                    <p class="p-destaques">Lorem Ipsum é simplesmente um texto fofo da indústria de impressão e tipografia</p>
+                                </div>
+                            </a>
+                            <a class="carousel-item" href="#five!">
+                                <div>
+                                    <img src="images/destaques5.gif" class="tamanho-imagem destaques-responsivo">
+                                    <h6 class="h6-destaques"><strong>Lorem Ipsum</strong></h6>
+                                    <p class="p-destaques">Lorem Ipsum é simplesmente um texto fofo da indústria de impressão e tipografia</p>
+                                </div>
+                            </a>     
+                            <a class="carousel-item" href="#six!">
+                                <div>
+                                    <img src="images/destaques6.gif" class="tamanho-imagem destaques-responsivo">
+                                    <h6 class="h6-destaques"><strong>Lorem Ipsum</strong></h6>
+                                    <p class="p-destaques">Lorem Ipsum é simplesmente um texto fofo da indústria de impressão e tipografia</p>
+                                </div>
+                            </a>
+                            <a class="carousel-item" href="#seven!">
+                                <div>
+                                    <img src="images/destaques7.gif" class="tamanho-imagem destaques-responsivo">
+                                    <h6 class="h6-destaques"><strong>Lorem Ipsum</strong></h6>
+                                    <p class="p-destaques">Lorem Ipsum é simplesmente um texto fofo da indústria de impressão e tipografia</p>
+                                </div>
+                            </a>
+                        </div>
+
+                    </div>   
+                </section>
+            </div>
+
+            <div class="row">
+                <div class="divider"></div>
+                <section class="col s12 m12 l12">
+                    <div class="centralizar titulo"><h5 class="center-align">DEPOIMENTOS</h5></div>
+                    <h5 class="center-align">Confira o que os usuários dizem sobre a vitrine virtual</h5>
+                    <div class="hide-on-small-only"><div class="container display">
+                            <a href="" class="waves-effect"><img src="images/lojas.gif" alt="" class="circle responsive-img depoimentos"></a>
+                            <a href="" class="waves-effect"><img src="images/lojas.gif" alt="" class="circle responsive-img depoimentos"></a>
+                            <a href="" class="waves-effect"><img src="images/lojas.gif" alt="" class="circle responsive-img depoimentos"></a>
+                        </div>
+                        <div class="container display container2">
+                            <div class="texto">
+                                <p><?php
+                                    $sql = "SELECT *FROM depoimentos order by comentario";
+                                    $CONEXAO = mysqli_query($CONEXAO, $sql);
+                                    while ($vreg = mysqli_fetch_row($CONEXAO)) {
+                                    $vcoluna1 = $vreg[1];
+                                    //$vcoluna2 = $vreg[1];
+                                    echo"<div>$vcoluna1</div>";
+                                    }
+                                    ?></p>
+                            </div>
+                            <div class="texto">
+                                <p><?php
+                                    $sql = "SELECT *FROM depoimentos order by comentario";
+                                    $CONEXAO = mysqli_query($CONEXAO, $sql);
+                                    while ($vreg = mysqli_fetch_row($CONEXAO)) {
+                                    $vcoluna1 = $vreg[1];
+                                    //$vcoluna2 = $vreg[1];
+                                    echo"<div>$vcoluna1</div>";
+                                    }
+                                    ?></p>
+                            </div>
+                            <div class="texto">
+                                <p><?php
+                                    $sql = "SELECT *FROM depoimentos order by comentario";
+                                    $CONEXAO = mysqli_query($CONEXAO, $sql);
+                                    while ($vreg = mysqli_fetch_row($CONEXAO)) {
+                                    $vcoluna1 = $vreg[1];
+                                    //$vcoluna2 = $vreg[1];
+                                    echo"<div>$vcoluna1</div>";
+                                    }
+                                    ?></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel show-on-small hide-on-large-only hide-on-med-only carousel-depoimentos">
+                        <a class="carousel-item" href="#one!">
+                            <div class="waves-effect"><img src="images/lojas.gif" alt="" class="circle responsive-img depoimentos depoimentos-carousel"></div>
+                            <h6 class="center-align"><strong>Lorem Ipsum</strong></h6>
+                            <p class="center-align">Lorem Ipsum é simplesmente um texto fofo da indústria de impressão e tipografia</p>
+                        </a>
+                        <a class="carousel-item" href="#two!">
+                            <div href="" class="waves-effect"><img src="images/lojas.gif" alt="" class="circle responsive-img depoimentos depoimentos-carousel"></div>
+                            <h6 class="center-align"><strong>Lorem Ipsum</strong></h6>
+                            <p class="center-align">Lorem Ipsum é simplesmente um texto fofo da indústria de impressão e tipografia</p>
+                        </a>
+                        <a class="carousel-item" href="#three!">
+                            <div href="" class="waves-effect"><img src="images/lojas.gif" alt="" class="circle responsive-img depoimentos depoimentos-carousel"></div>
+                            <h6 class="center-align"><strong>Lorem Ipsum</strong></h6>
+                            <p class="center-align">Lorem Ipsum é simplesmente um texto fofo da indústria de impressão e tipografia</p>
+                        </a>
+                    </div>
+
+                </section>
+            </div>
+
+            <footer class="row grey lighten-4">
+                <div class="divider"></div>
+                <section class="col s12 m12 l12">
+                    <h6 class="center-align follow-us">Follow us
+                        <div class="redes-sociais">
+                            <a href=""><img src="icons/fb.svg" class="icone"></a>
+                            <a href=""><img src="icons/instagram.svg" class="icone"></a>
+                            <a href=""><img src="icons/pinterest.svg" class="icone"></a>
+                        </div>
+                    </h6>
+                    <div class="col s12 m12 l6">
+                        <div class="container-ul display">
+                            <ul>
+                                <li><strong>INSTITUCIONAL</strong></li>
+                                <li><a href="">Quem Somos</a></li>
+                            </ul>
+                            <ul>
+                                <li><strong>AJUDA E SUPORTE</strong></li>
+                                <li><a href="">FAQ</a></li>
+                                <li><a href="">Entre em Contato</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col s12 m12 l6">
+                        <form class="formulario">
+                            <h6>Receba as novidades</h6>
+                            <div class="input-field col s12">
+                                <input id="email" type="email" class="validate">
+                                <label for="email" data-error="wrong" data-success="right">Email</label>
+                            </div>
+                            <button class="btn waves-effect waves-light deep-orange darken-1 alinhamento-enviar right" type="submit" name="action">Enviar
+                                <i class="material-icons right">send</i>
+                            </button>
+                        </form>
+                    </div>
+                    <div class="col s12 m12 l12">
+                        <h6 class="center-align copyright"><i class="material-icons">copyright</i>VITRINE VIRTUAL. Todos direitos reservados</h6>
+                    </div>
+                </section>            
+            </footer>
+        </main>
+
+
+        <!--Import jQuery before materialize.js-->
+        <script type="text/javascript" src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+        <script type="text/javascript" src="js/materialize.min.js"></script>
+        <script type="text/javascript">
+            $(document).ready(function () {
+                $(".button-collapse").sideNav();
+            })
+        </script>
+
+        <script type="text/javascript">
+            $(document).ready(function () {
+                // the "href" attribute of the modal trigger must specify the modal ID that wants to be triggered
+                $('.modal').modal();
+            });
+        </script>
+        <script type="text/javascript">
+            $(document).ready(function () {
+                $('.carousel').carousel({
+                    dist: 0,
+                    duration: 100,
+                    padding: 180,
+                    indicators: true,
+                });
+            });
+        </script>
+        <script type="text/javascript">
+            $(document).ready(function () {
+                $('.carousel.carousel-slider').carousel({
+                    fullWidth: true,
+                    indicators: true,
+                });
+            });
+        </script>
+        <script type="text/javascript">
+            $(document).ready(function () {
+                $('.collapsible').collapsible();
+            });
+
+        </script>
+        <script type="text/javascript">
+            $(document).ready(function () {
+                $(".button-collapse").sideNav();
+            })
+        </script>
+
+    </body>
+</html>
