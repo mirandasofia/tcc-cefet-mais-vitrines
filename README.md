@@ -56,7 +56,7 @@ O comerciante acessa uma área restrita após login e pode cadastrar novas publi
 ├── nbproject/              Configurações do projeto no NetBeans
 ├── php/                    Arquivos auxiliares de configuração e cadastro
 ├── Texto/                  Documento acadêmico do TCC em PDF
-├── config.php              Configuração de conexão com MySQL e função de upload
+├── config-exemple          Modelo de configuração de conexão com MySQL e função de upload
 ├── home.php                Página principal da aplicação
 ├── index.php               Tela inicial/cadastro/login
 ├── login.php               Processamento de autenticação
@@ -84,7 +84,15 @@ O comerciante acessa uma área restrita após login e pode cadastrar novas publi
 
 ## Banco de dados
 
-A conexão com o banco está configurada em `config.php` com os seguintes valores padrão:
+A conexão com o banco deve ser criada localmente a partir do arquivo `config-exemple`. Esse arquivo funciona como modelo seguro para o repositório: ele mostra quais variáveis precisam existir, mas não deve conter senhas reais de ambiente.
+
+Para configurar o projeto em uma máquina local, copie o exemplo para `config.php`:
+
+```powershell
+Copy-Item config-exemple config.php
+```
+
+Depois edite o `config.php` copiado com os dados do seu MySQL local. O arquivo final usado pela aplicação deve manter os valores abaixo, ajustados conforme o ambiente:
 
 ```php
 $SERVIDOR = "localhost";
@@ -93,6 +101,8 @@ $SENHA = "";
 $BANCO = "tcc";
 $PORT = 3306;
 ```
+
+O `config.php` local não deve ser enviado para o repositório, porque pode conter usuário, senha, porta ou nome de banco específicos da sua máquina. Mantenha versionado apenas o `config-exemple`.
 
 Pelas consultas presentes no código, o sistema espera tabelas como:
 
@@ -117,8 +127,9 @@ C:\xampp\htdocs\tcc
 
 4. Crie no MySQL um banco de dados chamado `tcc`.
 5. Configure as tabelas esperadas pelo sistema.
-6. Confira os dados de conexão em `config.php`.
-7. Acesse no navegador:
+6. Copie `config-exemple` para `config.php`.
+7. Confira os dados de conexão no `config.php` local.
+8. Acesse no navegador:
 
 ```text
 http://localhost/tcc/
@@ -129,6 +140,36 @@ ou diretamente:
 ```text
 http://localhost/tcc/home.php
 ```
+
+## Remover config.php do repositório remoto
+
+Se o arquivo `config.php` já foi enviado para o repositório remoto, remova-o do controle de versão sem apagar a sua cópia local:
+
+```bash
+git rm --cached config.php
+```
+
+Em seguida, adicione o arquivo ao `.gitignore` para evitar novos commits acidentais:
+
+```bash
+echo config.php >> .gitignore
+```
+
+Depois registre e envie a alteração:
+
+```bash
+git add .gitignore
+git commit -m "Remove config local do versionamento"
+git push
+```
+
+Se o arquivo versionado estiver em outro caminho, como `php/config.php`, substitua o caminho nos comandos. Por exemplo:
+
+```bash
+git rm --cached php/config.php
+```
+
+Esses comandos removem o arquivo dos próximos commits e do repositório remoto após o `git push`, mas preservam o arquivo local. Se alguma senha real já foi enviada ao remoto, troque essa senha no banco de dados, porque remover o arquivo do commit mais recente não apaga automaticamente o segredo do histórico antigo do Git.
 
 ## Fluxo geral da aplicação
 
@@ -152,4 +193,3 @@ http://localhost/tcc/home.php
 ## Contexto acadêmico
 
 Este repositório reúne os arquivos do projeto Mais Vitrines e o documento do trabalho de conclusão de curso disponível em `Texto/TCC - Mais Vitrines.pdf`. O sistema representa a implementação prática da proposta apresentada no trabalho: uma solução web para divulgação de vitrines, produtos e promoções, aproximando consumidores e estabelecimentos comerciais por meio de uma plataforma digital.
-
